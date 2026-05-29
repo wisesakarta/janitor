@@ -1,0 +1,5 @@
+.agent/
+.vscode/
+configs/
+logs/
+reports/
