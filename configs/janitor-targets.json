@@ -1,0 +1,137 @@
+{
+  "workspace_name": "janitor",
+  "default_drive": "C:",
+  "default_drives": [
+    "C:",
+    "D:",
+    "E:"
+  ],
+  "target_free_gb": 20,
+  "blocked_roots": [
+    "C:\\Windows",
+    "C:\\Program Files",
+    "C:\\Program Files (x86)",
+    "C:\\ProgramData",
+    "C:\\Recovery"
+  ],
+  "allowed_cleanup_roots": [
+    "%LOCALAPPDATA%",
+    "%APPDATA%",
+    "%USERPROFILE%\\.gemini",
+    "{cleanup_drive}\\$Recycle.Bin"
+  ],
+  "audit_profile": {
+    "default_drives": [
+      "C:",
+      "D:",
+      "E:"
+    ],
+    "large_file_threshold_mb": 512,
+    "top_large_files": 120,
+    "top_extensions": 30,
+    "top_directories": 20,
+    "max_files_per_drive": 300000,
+    "duplicate_min_size_mb": 64,
+    "top_duplicate_groups": 120,
+    "adaptive_sample_files": 1000,
+    "adaptive_target_seconds_per_drive": 180,
+    "adaptive_min_files_per_drive": 1500,
+    "adaptive_sample_max_seconds": 30,
+    "adaptive_fallback_files_per_drive": 20000,
+    "adaptive_min_files_per_second": 12,
+    "exclude_paths": [
+      "C:\\System Volume Information",
+      "D:\\System Volume Information",
+      "E:\\System Volume Information",
+      "C:\\$Recycle.Bin",
+      "D:\\$Recycle.Bin",
+      "E:\\$Recycle.Bin"
+    ]
+  },
+  "targets": [
+    {
+      "name": "local-temp",
+      "path": "%LOCALAPPDATA%\\Temp",
+      "mode": "contents",
+      "risk": "low",
+      "enabled": true
+    },
+    {
+      "name": "recycle-bin-current-user",
+      "path": "%SYSTEMDRIVE%\\$Recycle.Bin",
+      "mode": "contents",
+      "risk": "medium",
+      "enabled": false
+    },
+    {
+      "name": "code-cached-extension-vsixs",
+      "path": "%APPDATA%\\Code\\CachedExtensionVSIXs",
+      "mode": "path",
+      "risk": "low",
+      "enabled": true
+    },
+    {
+      "name": "code-webstorage",
+      "path": "%APPDATA%\\Code\\WebStorage",
+      "mode": "contents",
+      "risk": "medium",
+      "enabled": true
+    },
+    {
+      "name": "upnote-cache",
+      "path": "%APPDATA%\\UpNote\\Cache",
+      "mode": "contents",
+      "risk": "low",
+      "enabled": true
+    },
+    {
+      "name": "discord-cache",
+      "path": "%APPDATA%\\discord\\Cache",
+      "mode": "contents",
+      "risk": "medium",
+      "enabled": true
+    },
+    {
+      "name": "discord-code-cache",
+      "path": "%APPDATA%\\discord\\Code Cache",
+      "mode": "contents",
+      "risk": "medium",
+      "enabled": true
+    },
+    {
+      "name": "discord-gpu-cache",
+      "path": "%APPDATA%\\discord\\GPUCache",
+      "mode": "contents",
+      "risk": "medium",
+      "enabled": true
+    },
+    {
+      "name": "canva-cache",
+      "path": "%APPDATA%\\Canva\\Cache",
+      "mode": "contents",
+      "risk": "medium",
+      "enabled": true
+    },
+    {
+      "name": "canva-code-cache",
+      "path": "%APPDATA%\\Canva\\Code Cache",
+      "mode": "contents",
+      "risk": "medium",
+      "enabled": true
+    },
+    {
+      "name": "canva-gpu-cache",
+      "path": "%APPDATA%\\Canva\\GPUCache",
+      "mode": "contents",
+      "risk": "medium",
+      "enabled": true
+    },
+    {
+      "name": "software-distribution-download",
+      "path": "C:\\Windows\\SoftwareDistribution\\Download",
+      "mode": "contents",
+      "risk": "high",
+      "enabled": false
+    }
+  ]
+}

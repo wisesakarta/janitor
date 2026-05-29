@@ -1,5 +1,6 @@
 .agent/
 .vscode/
-configs/
-logs/
-reports/
+logs/*
+reports/*
+!logs/.gitkeep
+!reports/.gitkeep
